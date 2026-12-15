@@ -1,0 +1,412 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sua Imobiliária — Modelo de Portal Imobiliário</title>
+<meta name="description" content="Curadoria de imóveis especiais em Florianópolis: praia, Rio Tavares, Lagoa da Conceição e Morro das Pedras.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sua Imobiliária">
+<meta property="og:title" content="Sua Imobiliária — Sinta-se em casa, antes mesmo de entrar">
+<meta property="og:description" content="Curadoria de imóveis especiais no sua cidade: praia, Rio Tavares, Lagoa da Conceição e Morro das Pedras. Busca completa, dados consistentes e simulador de financiamento.">
+<meta property="og:url" content="https://cauanicordeiro.github.io/landing-demos/portal-modelo.html">
+<meta property="og:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sua Imobiliária — Sinta-se em casa, antes mesmo de entrar">
+<meta name="twitter:description" content="Curadoria de imóveis especiais no sua cidade, com busca completa e simulador de financiamento.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80">
+<meta name="theme-color" content="#f7f4ec">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23b5763f' stroke-width='6' stroke-linecap='round'%3E%3Ccircle cx='50' cy='50' r='42'/%3E%3Cpath d='M36 58a14 14 0 0 1 28 0'/%3E%3Cpath d='M10 60c7-5 13-5 20 0s13 5 20 0 13-5 20 0 13 5 20 0'/%3E%3Cpath d='M20 74c6-4 10-4 15 0s10 4 15 0 10-4 15 0 10 4 15 0'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#f7f4ec;--bg2:#eef0e6;--cartao:#fffefb;--linha:#dcd2ba;
+--madeira:#14606f;--madeira2:#0d4754;--cafe:#123038;--texto:#24383f;--suave:#5c6e66;
+--bronze:#b08d4f;--bronze2:#7d5f27;--verde:#1e9e52;
+--sombra:0 18px 44px rgba(18,48,56,.14);--raio:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Jost,system-ui,sans-serif;background:var(--bg);background-image:repeating-linear-gradient(0deg,rgba(20,96,111,.025) 0 1px,transparent 1px 4px);color:var(--texto);font-size:16.5px;line-height:1.6}
+h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,serif;color:var(--cafe)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:3px;border-radius:6px}
+/* ---------- topo ---------- */
+header{position:fixed;inset:0 0 auto 0;z-index:40;background:rgba(248,243,234,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.topo{max-width:1180px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px}
+.logo{text-decoration:none;line-height:1.05}
+.logo b{font-family:"Cormorant Garamond",serif;font-size:27px;letter-spacing:.1em;color:var(--cafe);font-weight:700}
+.logo b i{color:var(--bronze);font-style:normal}
+.logo span{display:block;font-size:9.5px;letter-spacing:.34em;color:var(--suave);margin-top:2px}
+nav.principal{margin-left:auto;display:flex;gap:26px;align-items:center}
+nav.principal a{text-decoration:none;font-size:14.5px;letter-spacing:.05em;color:var(--texto);padding:6px 0;border-bottom:1px solid transparent}
+nav.principal a:hover{border-color:var(--bronze);color:var(--madeira2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--madeira);color:#fdf8ee;font-weight:600;text-decoration:none;padding:13px 26px;border-radius:999px;border:1px solid var(--madeira);cursor:pointer;font-size:14px;letter-spacing:.05em;min-height:46px;transition:background .25s,transform .25s}
+.btn:hover{background:var(--madeira2);transform:translateY(-1px)}
+.btn-wa{background:var(--verde);border-color:var(--verde);color:#fff}
+.btn-wa:hover{background:#178544}
+.btn-linha{background:transparent;color:var(--madeira2);border-color:var(--madeira)}
+.btn-linha:hover{background:var(--bg2)}
+.btn-wa-pequeno{padding:10px 18px;min-height:42px;font-size:13px}
+.hamburguer{display:none;margin-left:auto;background:var(--cartao);border:1px solid var(--linha);border-radius:12px;width:46px;height:46px;cursor:pointer;font-size:20px;color:var(--cafe)}
+/* ---------- hero ---------- */
+.hero{max-width:1180px;margin:0 auto;padding:128px 20px 40px}
+.hero-grade{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.kicker{letter-spacing:.3em;font-size:11.5px;color:var(--bronze2);text-transform:uppercase;font-weight:600}
+.hero h1{font-size:clamp(40px,5.6vw,66px);line-height:1.06;margin:16px 0 18px;font-weight:600}
+.hero h1 em{color:var(--bronze2);font-style:italic}
+.hero .lead{color:var(--suave);font-size:18px;line-height:1.75;max-width:520px;margin:0 0 28px}
+.hero-acoes{display:flex;gap:12px;flex-wrap:wrap}
+.numeros{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}
+.numeros div b{font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--madeira2);display:block;line-height:1}
+.numeros div span{font-size:12.5px;color:var(--suave);letter-spacing:.06em;text-transform:uppercase}
+.hero-foto{position:relative}
+.hero-foto img{width:100%;height:540px;object-fit:cover;border-radius:26px;box-shadow:var(--sombra)}
+.hero-foto::after{content:"";position:absolute;inset:auto -14px -14px auto;width:62%;height:62%;border:1.5px solid var(--bronze);border-radius:26px;z-index:-1}
+.cartao-flutuante{position:absolute;left:-18px;bottom:26px;background:var(--cartao);border:1px solid var(--linha);border-left:4px solid var(--madeira);border-radius:16px;box-shadow:var(--sombra);padding:16px 20px;max-width:290px}
+.cartao-flutuante b{font-family:"Cormorant Garamond",serif;font-size:20px;color:var(--cafe);display:block}
+.cartao-flutuante span{color:var(--suave);font-size:13.5px}
+/* ---------- busca ---------- */
+.busca-wrap{max-width:1180px;margin:6px auto 0;padding:0 20px}
+.busca{background:var(--cartao);border:1px solid var(--linha);border-radius:var(--raio);box-shadow:var(--sombra);padding:16px;display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:10px}
+.busca label{font-size:11px;color:var(--suave);letter-spacing:.1em;text-transform:uppercase;display:block;margin:0 0 6px 4px}
+.busca select{width:100%;border:1px solid var(--linha);background:var(--bg);color:var(--texto);padding:13px 14px;border-radius:12px;font-size:15px;min-height:48px;font-family:inherit}
+/* ---------- seções ---------- */
+section{max-width:1180px;margin:0 auto;padding:84px 20px 10px}
+h2{font-size:clamp(32px,4.4vw,46px);margin:12px 0 12px;font-weight:600;line-height:1.12}
+.sub{color:var(--suave);line-height:1.75;max-width:620px;margin:0 0 34px;font-size:17px}
+.js-anim .revelar{transition:opacity .35s ease,transform .35s ease}
+html.js-anim .revelar{opacity:0;transform:translateY(10px)}
+html.js-anim .revelar.visivel{opacity:1;transform:none}
+.js-anim .revelar.visivel{opacity:1;transform:none}
+
+@media(prefers-reduced-motion:reduce){.revelar{opacity:1!important;transform:none!important;transition:none!important}}
+/* destaque */
+.destaque{display:grid;grid-template-columns:1.25fr 1fr;background:var(--cartao);border:1px solid var(--linha);border-radius:26px;overflow:hidden;box-shadow:var(--sombra)}
+.destaque img{width:100%;height:100%;min-height:420px;object-fit:cover}
+.destaque .txt{padding:48px 44px;display:flex;flex-direction:column;justify-content:center}
+.destaque .preco{font-family:"Cormorant Garamond",serif;font-size:38px;color:var(--madeira2);margin:18px 0 4px}
+.destaque p{color:var(--suave);line-height:1.8}
+.destaque .specs{color:var(--texto);font-size:15px}
+/* bairros */
+.bairros{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.bairro{position:relative;border-radius:22px;overflow:hidden;min-height:320px;display:flex;align-items:flex-end;color:#fff;text-decoration:none;box-shadow:var(--sombra)}
+.bairro img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.bairro:hover img{transform:scale(1.06)}
+.bairro::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,47,60,0) 42%,rgba(10,47,60,.8))}
+.bairro div{position:relative;z-index:2;padding:24px}
+.bairro span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#ecdcba}
+.bairro h3{margin:4px 0 2px;font-size:29px;color:#fff}
+.bairro p{margin:0;font-size:14px;color:#f0e7d4}
+/* filtros e cards */
+.filtros{background:var(--cartao);border:1px solid var(--linha);border-radius:var(--raio);padding:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px;box-shadow:0 10px 30px rgba(18,48,56,.08)}
+.filtros label{font-size:11px;color:var(--suave);display:block;margin:0 0 6px 4px;letter-spacing:.1em;text-transform:uppercase}
+.filtros select,.filtros input{width:100%;background:var(--bg);color:var(--texto);border:1px solid var(--linha);border-radius:12px;padding:12px 14px;font-size:15px;min-height:48px;font-family:inherit}
+.resultado{margin:20px 0 10px;color:var(--suave);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:22px}
+.card{background:var(--cartao);border:1px solid var(--linha);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--sombra)}
+.foto{position:relative;overflow:hidden}
+.foto img{width:100%;height:238px;object-fit:cover;display:block;background:#dde5da;transition:transform .7s ease}
+.card:hover .foto img{transform:scale(1.05)}
+.selo{position:absolute;top:14px;left:14px;background:rgba(13,61,76,.88);color:#ecdcba;font-size:10.5px;font-weight:600;letter-spacing:.14em;padding:7px 12px;border-radius:999px}
+.nfotos{position:absolute;bottom:12px;right:12px;background:rgba(13,61,76,.82);color:#fff;font-size:12px;padding:5px 10px;border-radius:999px}
+.corpo{padding:22px;display:flex;flex-direction:column;gap:7px;flex:1}
+.tag{color:var(--bronze2);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.card h3{margin:0;font-size:24px;line-height:1.25;font-weight:700}
+.specs{display:flex;flex-wrap:wrap;gap:6px 15px;color:var(--suave);font-size:14px}
+.areas{font-size:13px;color:var(--suave);line-height:1.55}
+.preco{font-family:"Cormorant Garamond",serif;font-size:28px;color:var(--madeira2);margin-top:6px}
+.custos{font-size:13px;color:var(--suave)}
+.acoes{display:flex;gap:9px;margin-top:auto;padding-top:14px}
+.acoes .btn{flex:1;padding:12px 8px;font-size:13px}
+.vazio{border:1px dashed var(--linha);border-radius:var(--raio);padding:34px;text-align:center;color:var(--suave);background:var(--cartao)}
+/* curadoria */
+.curadoria{background:linear-gradient(180deg,var(--bg2),var(--bg));border-radius:28px;padding:52px 44px}
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px;margin-top:8px}
+.passo .num{font-family:"Cormorant Garamond",serif;font-size:44px;color:var(--bronze);line-height:1}
+.passo b{font-family:"Cormorant Garamond",serif;font-size:23px;color:var(--cafe);display:block;margin:10px 0 8px}
+.passo p{color:var(--suave);line-height:1.75;margin:0}
+/* equipe */
+.equipe{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.corretor{display:flex;gap:15px;align-items:center;background:var(--cartao);border:1px solid var(--linha);border-radius:20px;padding:20px}
+.avatar{width:58px;height:58px;border-radius:50%;background:var(--madeira);color:#f3e8cf;font-family:"Cormorant Garamond",serif;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:20px;flex:none}
+.corretor b{display:block;color:var(--cafe);font-size:17px}.corretor span{color:var(--suave);font-size:13.5px;line-height:1.55}
+/* simulador */
+.sim{background:var(--cartao);border:1px solid var(--linha);border-radius:var(--raio);padding:28px;box-shadow:0 10px 30px rgba(18,48,56,.08)}
+.sim .linha{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px;margin-bottom:16px}
+.sim label{font-size:11px;color:var(--suave);display:block;margin:0 0 6px 4px;letter-spacing:.1em;text-transform:uppercase}
+.sim input{width:100%;background:var(--bg);color:var(--texto);border:1px solid var(--linha);border-radius:12px;padding:12px 14px;font-size:15px;min-height:48px;font-family:inherit}
+.sim .saida{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px}
+.sim .caixa{background:var(--bg2);border-radius:14px;padding:18px}
+.sim .caixa small{color:var(--suave);display:block;margin-bottom:4px}.sim .caixa b{font-family:"Cormorant Garamond",serif;font-size:24px;color:var(--madeira2)}
+/* datas */
+.datas{display:flex;gap:9px;flex-wrap:wrap}
+.datas button{background:var(--cartao);color:var(--madeira2);border:1px solid var(--linha);border-radius:999px;padding:11px 18px;cursor:pointer;font-size:14px;min-height:46px;font-family:inherit}
+.datas button.sel{background:var(--madeira);color:#fdf8ee;font-weight:600}
+/* cta */
+.cta{position:relative;border-radius:28px;overflow:hidden;color:#fff;text-align:center;padding:84px 26px;box-shadow:var(--sombra)}
+.cta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cta::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(60,44,28,.55),rgba(10,47,60,.8))}
+.cta div{position:relative;z-index:2}
+.cta h2{color:#fff}.cta p{color:#f0e7d4;max-width:560px;margin:0 auto 26px;line-height:1.8;font-size:17px}
+footer{background:var(--cafe);color:#cdbca0;padding:52px 20px 40px;text-align:center;font-size:14px;line-height:1.9;margin-top:90px}
+footer .logo b{color:#f3e8cf;font-size:24px}
+footer .logo span{color:#a68f6d}
+dialog{background:var(--cartao);color:var(--texto);border:0;border-radius:24px;max-width:720px;width:calc(100% - 32px);padding:0;box-shadow:var(--sombra)}
+dialog::backdrop{background:rgba(10,47,60,.6)}
+.dcorpo{padding:26px}.dcorpo img{width:100%;height:300px;object-fit:cover;border-radius:16px}
+.fechar{float:right;background:var(--bg);color:var(--cafe);border:1px solid var(--linha);border-radius:999px;width:44px;height:44px;cursor:pointer;font-size:16px}
+@media(max-width:860px){
+nav.principal{display:none;position:absolute;top:100%;left:12px;right:12px;background:var(--cartao);border:1px solid var(--linha);border-radius:18px;box-shadow:var(--sombra);padding:18px;flex-direction:column;align-items:stretch;gap:4px}
+nav.principal.aberto{display:flex}
+nav.principal a{padding:12px 8px;border-bottom:1px solid var(--linha)}
+.hamburguer{display:block}
+.hero{padding-top:112px}
+.hero-grade{grid-template-columns:1fr;gap:30px}
+.hero-foto img{height:330px}
+.cartao-flutuante{left:14px}
+.busca{grid-template-columns:1fr}
+.destaque{grid-template-columns:1fr}
+.destaque .txt{padding:34px 26px}
+.curadoria{padding:38px 26px}
+section{padding-top:64px}
+}
+</style><style>
+.logo{display:flex!important;align-items:center!important;gap:12px!important}
+.logo-simbolo{width:46px!important;height:46px!important;flex:none!important}
+.logo-texto{display:flex!important;flex-direction:column!important;line-height:1.05!important}
+.logo-texto b{font-size:28px!important}
+@media(max-width:560px){.logo-simbolo{width:38px!important;height:38px!important}.logo-texto b{font-size:23px!important}}
+</style>
+</head><body>
+<div style="position:sticky;top:0;z-index:999;background:#1f2937;color:#faf7f0;padding:10px 16px;text-align:center;font:600 14px/1.4 system-ui,sans-serif">Modelo demonstrativo de portal imobiliário · criado por caucode_ 💛 · sua marca, seus imóveis e seu WhatsApp entram aqui</div>
+<header><div class="topo">
+<a class="logo" href="#"><svg class="logo-simbolo" viewBox="0 0 100 100" fill="none" stroke="#b5763f" stroke-width="5" stroke-linecap="round" aria-hidden="true"><circle cx="50" cy="50" r="44"/><path d="M18 58a32 32 0 0 1 64 0"/><path d="M36 58a14 14 0 0 1 28 0"/><path d="M8 58c7-5 14-5 21 0s14 5 21 0 14-5 21 0 14 5 21 0" stroke-width="4.5"/><path d="M16 70c6-4 11-4 17 0s11 4 17 0 11-4 17 0 11 4 17 0" stroke-width="4.5"/><path d="M24 81c5-3 9-3 13 0s9 3 13 0 9-3 13 0 9 3 13 0" stroke-width="4.5"/></svg><span class="logo-texto"><b>ON<i>'</i>HAUS</b><span>IMÓVEIS ESPECIAIS</span></span></a>
+<button class="hamburguer" id="hamburguer" aria-label="Abrir menu" aria-expanded="false">☰</button>
+<nav class="principal" id="menu">
+<a href="#imoveis">Imóveis</a><a href="#bairros">Bairros</a><a href="#curadoria">Curadoria</a><a href="#equipe">Equipe</a><a href="#vender">Vender seu imóvel</a>
+<a class="btn btn-wa btn-wa-pequeno" href="https://wa.me/5500900000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Sua Imobiliária%20e%20quero%20falar%20com%20um%20especialista." target="_blank" rel="noopener">WhatsApp</a>
+</nav></div></header>
+
+<div class="hero"><div class="hero-grade">
+<div>
+<span class="kicker">Florianópolis · sua cidade</span>
+<h1>Sinta-se em casa, <em>antes mesmo de entrar</em></h1>
+<p class="lead">Curadoria de casas, coberturas e apartamentos especiais no praia, Rio Tavares, Lagoa da Conceição e Morro das Pedras. Poucos imóveis, escolhidos um a um — para você encontrar o seu com calma e confiança.</p>
+<div class="hero-acoes"><a class="btn" href="#imoveis">Ver imóveis em curadoria</a><a class="btn btn-linha" href="#curadoria">Como funciona</a></div>
+<div class="numeros">
+<div><b>4</b><span>bairros de atuação</span></div>
+<div><b>100%</b><span>imóveis verificados</span></div>
+<div><b>1 a 1</b><span>atendimento pessoal</span></div>
+</div>
+</div>
+<div class="hero-foto">
+<img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=960&q=75" alt="Casa em condomínio perto da praia">
+<div class="cartao-flutuante"><b>Casa no praia</b><span>4 quartos · piscina · R$ 3.400.000</span></div>
+</div>
+</div></div>
+
+<div class="busca-wrap"><div class="busca">
+<div><label>Quero</label><select id="b-negocio"><option value="venda">Comprar</option><option value="aluguel">Alugar</option></select></div>
+<div><label>Bairro</label><select id="b-bairro"><option value="">Todos os bairros</option><option>Campeche</option><option>Rio Tavares</option><option>Lagoa da Conceição</option><option>Morro das Pedras</option><option>Carianos</option><option>Agronômica</option></select></div>
+<div><label>Tipo de imóvel</label><select id="b-tipo"><option value="">Todos os tipos</option><option>Casa</option><option>Apartamento</option><option>Cobertura</option><option>Studio</option><option>Loft</option><option>Terreno</option></select></div>
+<div style="align-self:end"><button class="btn" style="width:100%" onclick="buscarHero()">Buscar</button></div>
+</div></div>
+
+<section class="revelar">
+<span class="kicker">Seleção da semana</span>
+<h2>Um imóvel, uma história</h2>
+<div class="destaque">
+<img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=960&q=75" alt="Casa em condomínio perto da praia">
+<div class="txt">
+<span class="kicker">praia · Cód. 2818</span>
+<h3 style="font-size:34px;margin:12px 0 0">Casa em condomínio com edícula e piscina</h3>
+<p>323 m² de privacidade a poucos minutos da praia: 3 suítes na casa principal, edícula completa para hóspedes ou home office, área gourmet e aquele silêncio bom que só o sua cidade oferece.</p>
+<p class="specs">4 quartos · 5 banheiros · 2 vagas · terreno de 372 m²</p>
+<div class="preco">R$ 3.400.000</div>
+<div style="margin-top:20px"><button class="btn" onclick="abrir(2818)">Conhecer o imóvel</button></div>
+</div></div>
+</section>
+
+<section id="bairros" class="revelar">
+<span class="kicker">Territórios</span>
+<h2>Os bairros da nossa curadoria</h2>
+<p class="sub">Conhecemos cada rua, cada condomínio e cada fim de tarde. Escolha o seu território.</p>
+<div class="bairros">
+<a class="bairro" href="#imoveis" onclick="filtrarBairro('Campeche')"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=960&q=75" alt="Campeche"><div><span>Praia e vida ao ar livre</span><h3>Campeche</h3><p>Areia branca, surf e o novo polo gastronômico da Ilha</p></div></a>
+<a class="bairro" href="#imoveis" onclick="filtrarBairro('Rio Tavares')"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=960&q=75" alt="Rio Tavares"><div><span>Verde e tranquilidade</span><h3>Rio Tavares</h3><p>Ruas arborizadas e casas com quintal de verdade</p></div></a>
+<a class="bairro" href="#imoveis" onclick="filtrarBairro('Lagoa da Conceição')"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=960&q=75" alt="Lagoa da Conceição"><div><span>Charme e gastronomia</span><h3>Lagoa da Conceição</h3><p>O coração boêmio da Ilha, com vista para a lagoa</p></div></a>
+<a class="bairro" href="#imoveis" onclick="filtrarBairro('Morro das Pedras')"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=960&q=75" alt="Morro das Pedras"><div><span>Vista para o mar aberto</span><h3>Morro das Pedras</h3><p>Silêncio, natureza e o nascer do sol no Atlântico</p></div></a>
+</div>
+</section>
+
+<section id="imoveis" class="revelar">
+<span class="kicker">Portfólio</span>
+<h2>Imóveis em curadoria</h2>
+<p class="sub">Dados verificados e consistentes: o que você vê no card é exatamente o que encontra na página do imóvel. Sem duplicados, sem surpresa.</p>
+<div class="filtros">
+<div><label>Negócio</label><select id="f-negocio"><option value="">Comprar e alugar</option><option value="venda">Comprar</option><option value="aluguel">Alugar</option></select></div>
+<div><label>Bairro</label><select id="f-bairro"><option value="">Todos</option><option>Campeche</option><option>Rio Tavares</option><option>Lagoa da Conceição</option><option>Morro das Pedras</option><option>Carianos</option><option>Agronômica</option></select></div>
+<div><label>Tipo</label><select id="f-tipo"><option value="">Todos</option><option>Casa</option><option>Apartamento</option><option>Cobertura</option><option>Studio</option><option>Loft</option><option>Terreno</option></select></div>
+<div><label>Quartos (mín.)</label><select id="f-quartos"><option value="0">Qualquer</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div>
+<div><label>Banheiros (mín.)</label><select id="f-banheiros"><option value="0">Qualquer</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div>
+<div><label>Área privativa até (m²)</label><input id="f-area" type="number" min="0" placeholder="Ex.: 200"></div>
+<div><label>Ordenar</label><select id="f-ordem"><option value="relevancia">Relevância</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option><option value="area">Maior área</option></select></div>
+</div>
+<p class="resultado" id="resultado"></p>
+<div class="grid" id="grid"></div>
+<div class="vazio" id="vazio" hidden>Nenhum imóvel com esses filtros. <a href="https://wa.me/5500900000000?text=Ol%C3%A1!%20Procuro%20um%20im%C3%B3vel%20e%20n%C3%A3o%20encontrei%20no%20site.%20Pode%20me%20ajudar%3F" target="_blank" rel="noopener" style="color:var(--bronze2);font-weight:600">Fale com um especialista</a> — temos imóveis em curadoria ainda não publicados.</div>
+</section>
+
+<section id="curadoria" class="revelar"><div class="curadoria">
+<span class="kicker">Nosso método</span>
+<h2>Curadoria, não catálogo</h2>
+<p class="sub">Não trabalhamos com milhares de anúncios. Trabalhamos com os certos — e acompanhamos você em cada passo.</p>
+<div class="passos">
+<div class="passo"><span class="num">01</span><b>Verificação presencial</b><p>Cada imóvel é visitado e conferido pela nossa equipe: metragens, documentação e estado real. O que está no site é o que você encontra na visita.</p></div>
+<div class="passo"><span class="num">02</span><b>Preço com fundamento</b><p>Avaliamos com base nas vendas reais da região. Você sabe exatamente por que um imóvel vale o que vale — sem achismo.</p></div>
+<div class="passo"><span class="num">03</span><b>Atendimento pessoal</b><p>Um corretor responsável por você, do primeiro café à escritura: nome, rosto e telefone direto, sem caixa genérica.</p></div>
+</div>
+</div></section>
+
+<section id="equipe" class="revelar">
+<span class="kicker">Especialistas</span>
+<h2>Quem cuida de você</h2>
+<p class="sub">Cada imóvel tem um corretor responsável, com nome, foto e CRECI. Você sempre sabe com quem está falando.</p>
+<div class="equipe">
+<div class="corretor"><div class="avatar">FP</div><div><b>Corretora Exemplo</b><span>Corretora responsável · CRECI 00000<br>Especialista na sua região</span></div><a class="btn btn-wa btn-wa-pequeno" style="margin-left:auto" href="https://wa.me/5500900000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20conhecer%20a%20curadoria%20de%20im%C3%B3veis." target="_blank" rel="noopener">Conversar</a></div>
+<div class="corretor"><div class="avatar">OH</div><div><b>Equipe de atendimento</b><span>Corretores especialistas no sua cidade<br>Atendimento personalizado, todos os dias</span></div><a class="btn btn-wa btn-wa-pequeno" style="margin-left:auto" href="https://wa.me/5500900000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20falar%20com%20um%20especialista." target="_blank" rel="noopener">Conversar</a></div>
+</div>
+</section>
+
+<section id="simulador" class="revelar">
+<span class="kicker">Planejamento</span>
+<h2>Simulador de financiamento</h2>
+<p class="sub">Sem pedir seu telefone antes: ajuste os valores e veja a parcela na hora. SAC e Price, com taxa editável.</p>
+<div class="sim">
+<div class="linha">
+<div><label>Valor do imóvel (R$)</label><input id="s-valor" type="number" value="1350000"></div>
+<div><label>Entrada (R$)</label><input id="s-entrada" type="number" value="270000"></div>
+<div><label>Prazo (meses)</label><input id="s-prazo" type="number" value="360"></div>
+<div><label>Taxa de juros (% ao ano)</label><input id="s-taxa" type="number" step="0.1" value="10.5"></div>
+</div>
+<div class="saida">
+<div class="caixa"><small>Valor financiado</small><b id="s-financiado">—</b></div>
+<div class="caixa"><small>Parcela Price (fixa)</small><b id="s-price">—</b></div>
+<div class="caixa"><small>1ª parcela SAC</small><b id="s-sac1">—</b></div>
+<div class="caixa"><small>Última parcela SAC</small><b id="s-sacn">—</b></div>
+</div>
+<p style="color:var(--suave);font-size:13px;margin:14px 0 0">Simulação ilustrativa, sem seguros e taxas administrativas. A aprovação depende da análise do banco.</p>
+</div>
+</section>
+
+<section class="revelar">
+<span class="kicker">Visitas</span>
+<h2>Agende uma visita</h2>
+<p class="sub">Escolha um dia útil — feriados e domingos já vêm bloqueados.</p>
+<div class="datas" id="datas"></div>
+<p class="resultado" id="data-escolhida"></p>
+</section>
+
+<section id="vender" class="revelar">
+<div class="cta">
+<img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=960&q=75" alt="">
+<div>
+<span class="kicker" style="color:#ecdcba">Para proprietários</span>
+<h2>Seu imóvel merece a curadoria certa</h2>
+<p>Avaliação gratuita com base nas vendas reais da região e uma estratégia de divulgação pensada para o seu imóvel — não um anúncio genérico perdido no meio de milhares.</p>
+<a class="btn btn-wa" href="https://wa.me/5500900000000?text=Ol%C3%A1!%20Quero%20uma%20avalia%C3%A7%C3%A3o%20gratuita%20do%20meu%20im%C3%B3vel." target="_blank" rel="noopener">Pedir avaliação gratuita</a>
+</div></div>
+</section>
+
+<footer>
+<a class="logo" href="#"><svg class="logo-simbolo" viewBox="0 0 100 100" fill="none" stroke="#b5763f" stroke-width="5" stroke-linecap="round" aria-hidden="true"><circle cx="50" cy="50" r="44"/><path d="M18 58a32 32 0 0 1 64 0"/><path d="M36 58a14 14 0 0 1 28 0"/><path d="M8 58c7-5 14-5 21 0s14 5 21 0 14-5 21 0 14 5 21 0" stroke-width="4.5"/><path d="M16 70c6-4 11-4 17 0s11 4 17 0 11-4 17 0 11 4 17 0" stroke-width="4.5"/><path d="M24 81c5-3 9-3 13 0s9 3 13 0 9-3 13 0 9 3 13 0" stroke-width="4.5"/></svg><span class="logo-texto"><b>ON<i>'</i>HAUS</b><span>IMÓVEIS ESPECIAIS</span></span></a>
+<p style="margin:18px 0 4px">Endereço da sua imobiliária · CRECI 00000-J</p>
+<p style="margin:0">(00) 90000-0000 · Curadoria de imóveis na sua cidade</p>
+<p style="margin:16px 0 0;font-size:12.5px;color:#a68f6d">Proposta de redesign demonstrativa · criado por caucode_ 💛</p>
+</footer>
+
+<dialog id="detalhe"><div class="dcorpo">
+<button class="fechar" onclick="document.getElementById('detalhe').close()" aria-label="Fechar">✕</button>
+<div id="d-conteudo"></div>
+</div></dialog>
+
+<script>
+const IMOVEIS=[
+{cod:2940,negocio:'venda',tipo:'Apartamento',bairro:'Agronômica',titulo:'Apartamento mobiliado perto da Beira-Mar',preco:2290000,quartos:2,suites:2,banheiros:3,vagas:2,privativa:93,total:132,terreno:null,iptuAno:2600,condo:1600,fotos:29,corretor:'Corretora Exemplo',img:'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=960&q=75',desc:'2 suítes, lavabo, sala integrada e varanda gourmet com churrasqueira. Totalmente mobiliado, a poucos passos da Beira-Mar Norte. Lazer completo no condomínio.'},
+{cod:3120,negocio:'venda',tipo:'Casa',bairro:'Rio Tavares',titulo:'Casa com quintal e living integrado',preco:1650000,quartos:3,suites:1,banheiros:3,vagas:1,privativa:141,total:160,terreno:211,iptuAno:null,condo:null,fotos:18,corretor:'Corretora Exemplo',img:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=960&q=75',desc:'1 suíte + 2 demi-suítes, living integrado e quintal. Áreas conferidas: 141 m² privativos, 160 m² construídos, terreno de 211 m².'},
+{cod:3110,negocio:'venda',tipo:'Casa',bairro:'Carianos',titulo:'Casa 3 quartos, 2 suítes',preco:1190000,quartos:3,suites:2,banheiros:3,vagas:2,privativa:118,total:118,terreno:180,iptuAno:1200,condo:null,fotos:14,corretor:'Equipe de atendimento',img:'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=960&q=75',desc:'118 m² construídos em terreno de 180 m². Imagens do projeto (imóvel na planta) identificadas como ilustrativas.'},
+{cod:3085,negocio:'venda',tipo:'Apartamento',bairro:'Campeche',titulo:'Apartamento 3 quartos perto da praia',preco:1350000,quartos:3,suites:1,banheiros:2,vagas:2,privativa:82,total:82,terreno:null,iptuAno:1200,condo:850,fotos:12,corretor:'Corretora Exemplo',img:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=960&q=75',desc:'82 m², 1 suíte, sacada e 2 vagas. A poucos minutos da Praia do Campeche.'},
+{cod:2818,negocio:'venda',tipo:'Casa',bairro:'Campeche',titulo:'Casa em condomínio com edícula',preco:3400000,quartos:4,suites:3,banheiros:5,vagas:2,privativa:323,total:323,terreno:372,iptuAno:null,condo:2100,fotos:24,corretor:'Corretora Exemplo',img:'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=960&q=75',desc:'3 suítes na casa principal + edícula com quarto e banheiro (4º quarto). 5 banheiros no total, piscina e área gourmet.'},
+{cod:3042,negocio:'venda',tipo:'Apartamento',bairro:'Lagoa da Conceição',titulo:'Apartamento garden com vista',preco:14045702,quartos:3,suites:3,banheiros:5,vagas:4,privativa:404,total:404,terreno:null,iptuAno:null,condo:null,fotos:8,corretor:'Equipe de atendimento',img:'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=960&q=75',desc:'Garden de 404 m², 3 suítes, dependência completa e 4 vagas. Fotos do imóvel separadas das áreas comuns do condomínio.'},
+{cod:3062,negocio:'aluguel',tipo:'Casa',bairro:'Rio Tavares',titulo:'Casa 2 quartos para alugar',preco:5100,quartos:2,suites:1,banheiros:2,vagas:1,privativa:70,total:130,terreno:130,iptuAno:null,condo:null,fotos:10,corretor:'Equipe de atendimento',img:'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=960&q=75',desc:'70 m² privativos em terreno de 130 m². Aluguel + encargos detalhados na página do imóvel.'},
+{cod:2942,negocio:'venda',tipo:'Studio',bairro:'Campeche',titulo:'Studio lançamento no Campeche',preco:502609,quartos:1,suites:0,banheiros:1,vagas:1,privativa:29,total:29,terreno:null,iptuAno:null,condo:null,fotos:6,corretor:'Equipe de atendimento',img:'https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=960&q=75',desc:'Studio de 29 m² em lançamento, ideal para investimento e locação de temporada.'},
+{cod:2852,negocio:'venda',tipo:'Loft',bairro:'Campeche',titulo:'Loft 1 quarto',preco:820000,quartos:1,suites:1,banheiros:1,vagas:1,privativa:55,total:55,terreno:null,iptuAno:null,condo:620,fotos:9,corretor:'Corretora Exemplo',img:'https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=960&q=75',desc:'Loft de 55 m² com pé-direito duplo e 1 vaga.'}
+];
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+function areasTxt(i){let t=`${i.privativa} m² privativos`;if(i.total&&i.total!==i.privativa)t+=` · ${i.total} m² construídos`;if(i.terreno)t+=` · terreno ${i.terreno} m²`;return t}
+function custosTxt(i){let p=[];if(i.condo)p.push(`Condomínio ${brl(i.condo)}/mês`);if(i.iptuAno)p.push(`IPTU ${brl(i.iptuAno)}/ano`);return p.length?p.join(' · '):'Custos sob consulta'}
+function wa(i){const msg=encodeURIComponent(`Olá, ${i.corretor}! Vim pelo site e quero saber mais sobre o imóvel cód. ${i.cod} (${i.titulo}, ${i.bairro}).`);return `https://wa.me/5500900000000?text=${msg}`}
+function card(i){return `<article class="card">
+<div class="foto"><img src="${i.img}" alt="${i.titulo}" loading="lazy"><span class="selo">${i.negocio==='venda'?'À VENDA':'PARA ALUGAR'}</span><span class="nfotos">📷 ${i.fotos} fotos</span></div>
+<div class="corpo"><span class="tag">${i.bairro} · Cód. ${i.cod}</span>
+<h3>${i.titulo}</h3>
+<div class="specs"><span>🛏 ${i.quartos} quartos${i.suites?` (${i.suites} suíte${i.suites>1?'s':''})`:''}</span><span>🚿 ${i.banheiros} banheiros</span><span>🚗 ${i.vagas} vaga${i.vagas>1?'s':''}</span></div>
+<div class="areas">${areasTxt(i)}</div>
+<div class="preco">${brl(i.preco)}${i.negocio==='aluguel'?'/mês':''}</div>
+<div class="custos">${custosTxt(i)}</div>
+<div class="acoes"><button class="btn btn-linha" onclick="abrir(${i.cod})">Detalhes</button><a class="btn btn-wa" href="${wa(i)}" target="_blank" rel="noopener">WhatsApp</a></div>
+</div></article>`}
+function filtrar(){
+const neg=document.getElementById('f-negocio').value,bai=document.getElementById('f-bairro').value,tip=document.getElementById('f-tipo').value;
+const q=+document.getElementById('f-quartos').value,b=+document.getElementById('f-banheiros').value;
+const amax=+document.getElementById('f-area').value||Infinity,ord=document.getElementById('f-ordem').value;
+let r=IMOVEIS.filter(i=>(!neg||i.negocio===neg)&&(!bai||i.bairro===bai)&&(!tip||i.tipo===tip)&&i.quartos>=q&&i.banheiros>=b&&i.privativa<=amax);
+if(ord==='menor')r.sort((a,b)=>a.preco-b.preco);if(ord==='maior')r.sort((a,b)=>b.preco-a.preco);if(ord==='area')r.sort((a,b)=>b.privativa-a.privativa);
+document.getElementById('grid').innerHTML=r.map(card).join('');
+document.getElementById('vazio').hidden=r.length>0;
+const ctx=[neg==='venda'?'à venda':neg==='aluguel'?'para alugar':'',tip?tip+'s':'imóveis',bai?'em '+bai:'no sua cidade'].filter(Boolean).join(' ');
+document.getElementById('resultado').textContent=`${r.length} ${ctx} — dados verificados, sem duplicados.`;
+}
+['f-negocio','f-bairro','f-tipo','f-quartos','f-banheiros','f-area','f-ordem'].forEach(id=>document.getElementById(id).addEventListener('input',filtrar));
+function buscarHero(){document.getElementById('f-negocio').value=document.getElementById('b-negocio').value;document.getElementById('f-bairro').value=document.getElementById('b-bairro').value;document.getElementById('f-tipo').value=document.getElementById('b-tipo').value;filtrar();document.getElementById('imoveis').scrollIntoView({behavior:'smooth'})}
+function filtrarBairro(b){document.getElementById('f-bairro').value=b;filtrar()}
+function abrir(cod){const i=IMOVEIS.find(x=>x.cod===cod);
+document.getElementById('d-conteudo').innerHTML=`<img src="${i.img}" alt="${i.titulo}">
+<p class="tag" style="margin-top:18px">${i.bairro} · Cód. ${i.cod} · ${i.fotos} fotos do imóvel</p>
+<h3 style="margin:8px 0;font-size:30px">${i.titulo}</h3>
+<div class="specs"><span>🛏 ${i.quartos} quartos (${i.suites} suítes)</span><span>🚿 ${i.banheiros} banheiros</span><span>🚗 ${i.vagas} vagas</span></div>
+<p class="areas">${areasTxt(i)}</p><p style="line-height:1.8;color:var(--suave)">${i.desc}</p>
+<div class="preco">${brl(i.preco)}${i.negocio==='aluguel'?'/mês':''}</div><p class="custos">${custosTxt(i)}</p>
+<div class="corretor" style="margin-top:18px"><div class="avatar">${i.corretor.split(' ').map(p=>p[0]).slice(0,2).join('')}</div><div><b>${i.corretor}</b><span>Corretora responsável por este imóvel · CRECI</span></div></div>
+<div class="acoes"><a class="btn btn-wa" href="${wa(i)}" target="_blank" rel="noopener">Falar no WhatsApp</a><button class="btn btn-linha" onclick="document.getElementById('detalhe').close();document.getElementById('simulador').scrollIntoView()">Simular financiamento</button></div>`;
+document.getElementById('detalhe').showModal();document.getElementById('s-valor').value=i.negocio==='venda'?i.preco:1350000;simular();}
+function simular(){
+const v=+document.getElementById('s-valor').value||0,e=+document.getElementById('s-entrada').value||0,n=+document.getElementById('s-prazo').value||1,ta=(+document.getElementById('s-taxa').value||0)/100;
+const P=Math.max(v-e,0),i=Math.pow(1+ta,1/12)-1;
+const price=i>0?P*i/(1-Math.pow(1+i,-n)):P/n;
+const sac1=P/n+P*i,sacn=P/n+(P/n)*i;
+document.getElementById('s-financiado').textContent=brl(P);
+document.getElementById('s-price').textContent=brl(price);
+document.getElementById('s-sac1').textContent=brl(sac1);
+document.getElementById('s-sacn').textContent=brl(sacn);}
+['s-valor','s-entrada','s-prazo','s-taxa'].forEach(id=>document.getElementById(id).addEventListener('input',simular));
+const FERIADOS=['12-25','01-01','12-31','12-24'];
+(function(){const wrap=document.getElementById('datas');const hoje=new Date();let geradas=0,d=1;
+while(geradas<10&&d<30){const dt=new Date(hoje);dt.setDate(hoje.getDate()+d);d++;
+const chave=String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');
+if(dt.getDay()===0||FERIADOS.includes(chave))continue;
+const btn=document.createElement('button');btn.textContent=dt.toLocaleDateString('pt-BR',{weekday:'short',day:'2-digit',month:'2-digit'});
+btn.onclick=()=>{wrap.querySelectorAll('button').forEach(x=>x.classList.remove('sel'));btn.classList.add('sel');
+document.getElementById('data-escolhida').innerHTML=`Visita pré-agendada para <b>${dt.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'})}</b> — confirme no WhatsApp e nossa equipe valida o horário.`};
+wrap.appendChild(btn);geradas++;}})();
+const ham=document.getElementById('hamburguer'),menu=document.getElementById('menu');
+ham.addEventListener('click',()=>{const aberto=menu.classList.toggle('aberto');ham.setAttribute('aria-expanded',aberto);ham.textContent=aberto?'✕':'☰'});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('aberto');ham.textContent='☰'}));
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  document.documentElement.classList.add('js-anim');
+  const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visivel');obs.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px 320px 0px'});
+  document.querySelectorAll('.revelar').forEach(el=>obs.observe(el));
+  setTimeout(()=>document.querySelectorAll('.revelar:not(.visivel)').forEach(el=>el.classList.add('visivel')),1200);
+}
+filtrar();simular();
+</script></body></html>
