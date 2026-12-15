@@ -386,9 +386,9 @@ ham.addEventListener('click',()=>{const aberto=menu.classList.toggle('aberto');h
 menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('aberto');ham.textContent='☰'}));
 if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
   document.documentElement.classList.add('js-anim');
-  const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visivel');obs.unobserve(e.target)}}),{threshold:.05,rootMargin:'0px 0px -40px 0px'});
+  const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visivel');obs.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px 240px 0px'});
   document.querySelectorAll('.revelar').forEach(el=>obs.observe(el));
-  setTimeout(()=>document.querySelectorAll('.revelar:not(.visivel)').forEach(el=>el.classList.add('visivel')),4000);
+  setTimeout(()=>document.querySelectorAll('.revelar:not(.visivel)').forEach(el=>el.classList.add('visivel')),1500);
 }
 filtrar();simular();
 </script></body></html>
