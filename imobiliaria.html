@@ -6,11 +6,11 @@
 <style>
 :root{
 --bg:#f8f3ea;--bg2:#f1e8d8;--cartao:#fffdf8;--linha:#e4d7bf;
---madeira:#7a5a3a;--madeira2:#5d4227;--cafe:#3c2c1c;--texto:#43352a;--suave:#857562;
+--madeira:#7a5a3a;--madeira2:#5d4227;--cafe:#3c2c1c;--texto:#43352a;--suave:#6f5c46;
 --bronze:#a97e46;--bronze2:#8f6835;--verde:#1e9e52;
 --sombra:0 18px 44px rgba(92,66,39,.13);--raio:20px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:Jost,system-ui,sans-serif;background:var(--bg);color:var(--texto);font-size:16.5px;line-height:1.6}
+body{margin:0;font-family:Jost,system-ui,sans-serif;background:var(--bg);background-image:repeating-linear-gradient(0deg,rgba(122,90,58,.022) 0 1px,transparent 1px 4px);color:var(--texto);font-size:16.5px;line-height:1.6}
 h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,serif;color:var(--cafe)}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--bronze);outline-offset:3px;border-radius:6px}
@@ -93,7 +93,7 @@ h2{font-size:clamp(32px,4.4vw,46px);margin:12px 0 12px;font-weight:600;line-heig
 .nfotos{position:absolute;bottom:12px;right:12px;background:rgba(60,44,28,.82);color:#fff;font-size:12px;padding:5px 10px;border-radius:999px}
 .corpo{padding:22px;display:flex;flex-direction:column;gap:7px;flex:1}
 .tag{color:var(--bronze2);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
-.card h3{margin:0;font-size:24px;line-height:1.25;font-weight:600}
+.card h3{margin:0;font-size:24px;line-height:1.25;font-weight:700}
 .specs{display:flex;flex-wrap:wrap;gap:6px 15px;color:var(--suave);font-size:14px}
 .areas{font-size:13px;color:var(--suave);line-height:1.55}
 .preco{font-family:"Cormorant Garamond",serif;font-size:28px;color:var(--madeira2);margin-top:6px}
@@ -144,7 +144,7 @@ nav.principal a{padding:12px 8px;border-bottom:1px solid var(--linha)}
 .hamburguer{display:block}
 .hero{padding-top:112px}
 .hero-grade{grid-template-columns:1fr;gap:30px}
-.hero-foto img{height:380px}
+.hero-foto img{height:330px}
 .cartao-flutuante{left:14px}
 .busca{grid-template-columns:1fr}
 .destaque{grid-template-columns:1fr}
