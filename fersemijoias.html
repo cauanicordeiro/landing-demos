@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FER Semijoias — Vitrine da semana · Ourinhos/SP</title>
-<meta name="description" content="Semijoias folheadas a ouro 18k e prata, hipoalergênicas, que não escurecem. Vitrine da semana com peças reais e preços. Nosso estoque gira toda semana: peça as novidades no WhatsApp. Ourinhos/SP.">
+<meta name="description" content="Semijoias folheadas a ouro 18k e prata, hipoalergênicas, que não escurecem. Vitrine da semana com peças reais e preços. Estoque novo toda semana: peça as novidades no WhatsApp. Ourinhos/SP.">
 <meta property="og:title" content="FER Semijoias — vitrine da semana">
-<meta property="og:description" content="Peças folheadas a ouro 18k para usar todos os dias. Estoque giratório: peça as novidades no WhatsApp.">
+<meta property="og:description" content="Peças folheadas a ouro 18k para usar todos os dias. Estoque novo toda semana: peça as novidades no WhatsApp.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://cauanicordeiro.github.io/landing-demos/img-fer2/peca-anel-cravejado.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,191 +14,156 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --fundo:#fdf8f4; --cartao:#ffffff; --rosa:#f6e3e0; --rosa2:#eecfc9; --rosa-forte:#c98a80;
-    --ouro:#b07d2b; --ouro2:#cfa14f; --tinta:#33241d; --tinta2:#7a6558; --linha:#efdfd3;
-    --verde:#1f7a4d; --raio:20px; --sombra:0 14px 34px rgba(122,84,58,.12);
+    --fundo:#fdfaf6; --cartao:#ffffff; --rosa:#f7e8e4; --linha:#eee0d2;
+    --ouro:#b07d2b; --tinta:#33241d; --tinta2:#7a6558; --verde:#1f7a4d;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:'Inter',system-ui,sans-serif;background:var(--fundo);color:var(--tinta);line-height:1.6;-webkit-font-smoothing:antialiased}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--fundo);color:var(--tinta);line-height:1.55;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;line-height:1.12}
   a{color:inherit;text-decoration:none}
   img{display:block;max-width:100%}
-  .wrap{width:min(1140px,92%);margin:0 auto}
+  .wrap{width:min(1100px,92%);margin:0 auto}
   :focus-visible{outline:3px solid var(--ouro);outline-offset:2px;border-radius:8px}
-  .kicker{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--ouro);font-weight:700}
-  .btn{display:inline-flex;align-items:center;gap:9px;padding:14px 24px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .15s ease,background .15s ease;border:1px solid transparent;cursor:pointer}
-  .btn.verde{background:var(--verde);color:#fff;box-shadow:0 10px 22px rgba(31,122,77,.25)}
-  .btn.verde:hover{background:#186a41;transform:translateY(-1px)}
-  .btn.ouro{background:linear-gradient(120deg,var(--ouro2),var(--ouro));color:#fff}
-  .btn.ouro:hover{filter:brightness(1.07);transform:translateY(-1px)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:700;font-size:15px;border:1px solid transparent;cursor:pointer}
+  .btn.verde{background:var(--verde);color:#fff}
+  .btn.verde:hover{background:#186a41}
   .btn.linha{background:#fff;border-color:var(--linha);color:var(--tinta)}
-  .btn.linha:hover{border-color:var(--ouro2)}
-  .btn.pequeno{padding:10px 18px;font-size:14px;white-space:nowrap}
+  .btn.linha:hover{border-color:var(--ouro)}
+  .btn.pequeno{padding:9px 16px;font-size:14px;white-space:nowrap}
 
-  .faixa{background:var(--tinta);color:#f3e4cf;text-align:center;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;padding:9px 12px;font-weight:600}
-  header{position:sticky;top:0;z-index:30;background:rgba(253,248,244,.97);border-bottom:1px solid var(--linha)}
+  header{position:sticky;top:0;z-index:30;background:var(--fundo);border-bottom:1px solid var(--linha)}
   .topo{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:12px}
-  .marca{display:flex;align-items:center;gap:12px}
-  .marca img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--rosa2)}
-  .marca .nome{font-family:'Fraunces',serif;font-size:21px;font-weight:700;letter-spacing:.06em;line-height:1}
+  .marca{display:flex;align-items:center;gap:10px;min-width:0}
+  .marca img{width:38px;height:38px;border-radius:50%;object-fit:cover;flex:none}
+  .marca .nome{font-family:'Fraunces',serif;font-size:18px;font-weight:700;letter-spacing:.05em;white-space:nowrap}
   .marca .nome span{color:var(--ouro)}
-  .marca small{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--tinta2)}
-  nav{display:flex;gap:22px;align-items:center}
+  .marca small{display:block;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--tinta2)}
+  nav{display:flex;gap:20px;align-items:center}
   nav a{font-size:14px;font-weight:600;color:var(--tinta2)}
   nav a:hover{color:var(--ouro)}
   @media(max-width:760px){nav a:not(.btn){display:none}}
 
-  /* hero */
-  .hero{padding:44px 0 8px}
-  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
-  @media(max-width:880px){.hero-grid{grid-template-columns:1fr;gap:28px}}
-  .hero h1{font-size:clamp(36px,5.6vw,58px);margin:16px 0 16px}
+  /* hero enxuto */
+  .hero{padding:28px 0 8px}
+  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+  .hero-foto img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:24px}
+  .hero h1{font-size:clamp(32px,5vw,50px);margin-bottom:12px}
   .hero h1 em{font-style:italic;color:var(--ouro)}
-  .hero p.lead{font-size:17.5px;color:var(--tinta2);max-width:50ch;margin-bottom:24px}
-  .aviso-giro{display:flex;gap:12px;background:var(--rosa);border:1px solid var(--rosa2);border-radius:16px;padding:16px 18px;margin-bottom:26px;max-width:540px}
-  .aviso-giro .icone{font-size:22px;line-height:1.2}
-  .aviso-giro p{font-size:14.5px;color:#6d4a40}
-  .aviso-giro strong{color:var(--tinta)}
-  .hero-acoes{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
-  .hero-provas{display:flex;gap:20px;flex-wrap:wrap;font-size:13.5px;font-weight:600;color:var(--tinta2)}
-  .hero-provas span{display:flex;gap:7px;align-items:center}
-  .hero-provas svg{color:var(--ouro)}
-  .hero-foto{position:relative}
-  .hero-foto img.principal{width:100%;aspect-ratio:1;object-fit:cover;border-radius:28px;box-shadow:var(--sombra)}
-  .hero-foto .cartao-preco{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.96);border-radius:16px;padding:12px 16px;box-shadow:var(--sombra);max-width:280px}
-  .cartao-preco small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ouro);font-weight:700}
-  .cartao-preco strong{font-family:'Fraunces',serif;font-size:20px}
-  .cartao-preco .valor{color:var(--ouro);font-weight:700}
-  .hero-foto .mini{position:absolute;right:-10px;top:-14px;width:118px;height:118px;object-fit:cover;border-radius:20px;border:4px solid var(--fundo);box-shadow:var(--sombra);transform:rotate(4deg)}
-  @media(max-width:880px){.hero-foto .mini{right:8px}}
+  .hero p{font-size:16.5px;color:var(--tinta2);margin-bottom:20px;max-width:46ch}
+  .hero-acoes{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+  .hero-nota{font-size:14px;color:var(--tinta2)}
+  .hero-nota strong{color:var(--tinta)}
+  @media(max-width:820px){
+    .hero{padding-top:18px}
+    .hero-grid{grid-template-columns:1fr;gap:20px}
+    .hero-foto{order:-1}
+    .hero-foto img{aspect-ratio:4/3}
+    .hero h1{font-size:32px}
+  }
 
-  section{padding:64px 0}
-  .cabeca{max-width:660px;margin-bottom:34px}
-  .cabeca.centro{margin-left:auto;margin-right:auto;text-align:center}
-  .cabeca h2{font-size:clamp(30px,4.4vw,44px);margin:12px 0 10px}
+  section{padding:52px 0}
+  .cabeca{max-width:620px;margin-bottom:26px}
+  .cabeca h2{font-size:clamp(27px,4vw,38px);margin-bottom:8px}
   .cabeca h2 em{font-style:italic;color:var(--ouro)}
-  .cabeca p{color:var(--tinta2);font-size:16px}
+  .cabeca p{color:var(--tinta2);font-size:15.5px}
 
-  /* vitrine */
-  .vitrine-cabeca{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:8px}
-  .atualizado{font-size:13px;color:var(--tinta2);background:#fff;border:1px solid var(--linha);padding:8px 14px;border-radius:999px;font-weight:600}
+  .vitrine-cabeca{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap}
+  .atualizado{font-size:13px;color:var(--tinta2);font-weight:600;padding-bottom:26px}
   .atualizado b{color:var(--ouro)}
-  .filtros{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 26px}
-  .filtro{border:1px solid var(--linha);background:#fff;padding:9px 18px;border-radius:999px;font-size:14px;font-weight:600;color:var(--tinta2);cursor:pointer;font-family:inherit}
-  .filtro:hover{border-color:var(--ouro2);color:var(--ouro)}
+  .filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+  .filtro{border:1px solid var(--linha);background:#fff;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:600;color:var(--tinta2);cursor:pointer;font-family:inherit}
   .filtro.ativo{background:var(--tinta);color:#fff;border-color:var(--tinta)}
-  .pecas{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .pecas{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
   @media(max-width:980px){.pecas{grid-template-columns:repeat(3,1fr)}}
-  @media(max-width:660px){.pecas{grid-template-columns:repeat(2,1fr);gap:14px}}
-  .peca{background:var(--cartao);border:1px solid var(--linha);border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
-  .peca:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
+  @media(max-width:660px){.pecas{grid-template-columns:repeat(2,1fr);gap:12px}}
+  .peca{background:var(--cartao);border:1px solid var(--linha);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
   .peca .foto{position:relative;aspect-ratio:1;overflow:hidden;background:var(--rosa)}
-  .peca .foto img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-  .peca:hover .foto img{transform:scale(1.05)}
-  .peca .tag{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.95);color:var(--ouro);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
-  .peca .corpo{padding:16px;display:flex;flex-direction:column;gap:4px;flex:1}
-  .peca h3{font-size:17px}
-  .peca .detalhe{font-size:13px;color:var(--tinta2)}
-  .peca .preco{font-family:'Fraunces',serif;font-size:21px;color:var(--ouro);font-weight:700;margin-top:6px}
-  .peca .preco small{font-size:12px;color:var(--tinta2);font-family:'Inter',sans-serif;font-weight:600}
-  .peca .pedir{margin-top:auto;padding-top:12px}
-  .peca .pedir a{display:block;text-align:center;background:var(--rosa);color:#8a4f43;font-weight:700;font-size:14px;padding:11px;border-radius:12px}
+  .peca .foto img{width:100%;height:100%;object-fit:cover}
+  .peca .tag{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.95);color:var(--ouro);font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+  .peca .corpo{padding:14px;display:flex;flex-direction:column;gap:3px;flex:1}
+  .peca h3{font-size:16px}
+  .peca .detalhe{font-size:12.5px;color:var(--tinta2)}
+  .peca .preco{font-family:'Fraunces',serif;font-size:20px;color:var(--ouro);font-weight:700;margin-top:4px}
+  .peca .preco small{font-size:11.5px;color:var(--tinta2);font-family:'Inter',sans-serif;font-weight:600}
+  .peca .pedir{margin-top:auto;padding-top:10px}
+  .peca .pedir a{display:block;text-align:center;background:var(--rosa);color:#8a4f43;font-weight:700;font-size:13.5px;padding:10px;border-radius:11px}
   .peca .pedir a:hover{background:var(--verde);color:#fff}
   .peca.oculta{display:none}
-  .vitrine-fim{text-align:center;margin-top:34px;background:var(--rosa);border:1px solid var(--rosa2);border-radius:24px;padding:30px 22px}
-  .vitrine-fim h3{font-size:26px;margin-bottom:8px}
-  .vitrine-fim p{color:#6d4a40;max-width:56ch;margin:0 auto 18px;font-size:15.5px}
+  .vitrine-fim{text-align:center;margin-top:28px}
+  .vitrine-fim p{color:var(--tinta2);max-width:54ch;margin:0 auto 16px;font-size:15.5px}
+  .vitrine-fim strong{color:var(--tinta)}
 
-  /* categorias */
-  .categorias{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .categorias{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
   @media(max-width:860px){.categorias{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:540px){.categorias{grid-template-columns:1fr}}
-  .categoria{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:14px;transition:transform .15s ease,box-shadow .15s ease}
-  .categoria:hover{transform:translateY(-3px);box-shadow:var(--sombra)}
-  .categoria img{width:74px;height:74px;border-radius:14px;object-fit:cover;flex:none}
-  .categoria h3{font-size:18px}
-  .categoria p{font-size:13.5px;color:var(--tinta2)}
+  .categoria{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--linha);border-radius:18px;padding:12px}
+  .categoria:hover{border-color:var(--ouro)}
+  .categoria img{width:64px;height:64px;border-radius:12px;object-fit:cover;flex:none}
+  .categoria h3{font-size:16.5px}
+  .categoria p{font-size:13px;color:var(--tinta2)}
   .categoria .desde{font-size:13px;font-weight:700;color:var(--ouro)}
 
-  /* sobre */
-  .sobre{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
-  @media(max-width:860px){.sobre{grid-template-columns:1fr}}
-  .sobre .fotos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .sobre .fotos img{border-radius:20px;aspect-ratio:1;object-fit:cover;width:100%}
-  .sobre .fotos img:first-child{grid-column:1/-1;aspect-ratio:16/10}
-  .sobre h2{font-size:clamp(30px,4.4vw,44px);margin:12px 0 14px}
+  .sobre{display:grid;grid-template-columns:.85fr 1.15fr;gap:36px;align-items:center}
+  @media(max-width:820px){.sobre{grid-template-columns:1fr;gap:22px}}
+  .sobre .foto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px}
+  .sobre h2{font-size:clamp(27px,4vw,38px);margin-bottom:12px}
   .sobre h2 em{font-style:italic;color:var(--ouro)}
-  .sobre p{color:var(--tinta2);font-size:16px;margin-bottom:14px}
-  .sobre .assinatura{display:flex;align-items:center;gap:14px;margin-top:20px}
-  .sobre .assinatura img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--rosa2)}
-  .sobre .assinatura strong{font-family:'Fraunces',serif;font-size:19px;display:block;line-height:1.2}
+  .sobre p{color:var(--tinta2);font-size:15.5px;margin-bottom:12px}
+  .sobre .assinatura{display:flex;align-items:center;gap:12px;margin-top:16px}
+  .sobre .assinatura img{width:48px;height:48px;border-radius:50%;object-fit:cover}
+  .sobre .assinatura strong{font-family:'Fraunces',serif;font-size:17px;display:block;line-height:1.2}
   .sobre .assinatura span{font-size:13px;color:var(--tinta2)}
 
-  /* como funciona */
   .como{background:#fff;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
-  .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   @media(max-width:820px){.passos{grid-template-columns:1fr}}
-  .passo{background:var(--fundo);border:1px solid var(--linha);border-radius:var(--raio);padding:26px}
-  .passo .num{font-family:'Fraunces',serif;font-style:italic;font-size:36px;color:var(--rosa-forte);line-height:1;margin-bottom:10px}
-  .passo h3{font-size:20px;margin-bottom:6px}
-  .passo p{font-size:14.5px;color:var(--tinta2)}
-  .pagamentos{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px}
-  .pagamentos span{background:var(--rosa);color:#8a4f43;padding:8px 16px;border-radius:999px;font-size:13px;font-weight:700}
+  .passo{border:1px solid var(--linha);border-radius:18px;padding:22px;background:var(--fundo)}
+  .passo .num{font-family:'Fraunces',serif;font-style:italic;font-size:30px;color:var(--ouro);line-height:1;margin-bottom:8px}
+  .passo h3{font-size:18px;margin-bottom:5px}
+  .passo p{font-size:14px;color:var(--tinta2)}
+  .selos{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:26px;font-size:13.5px;font-weight:600;color:var(--tinta2);text-align:center}
+  .selos span{display:flex;gap:6px;align-items:center}
+  .selos svg{color:var(--ouro)}
 
-  /* benefícios */
-  .beneficios{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  @media(max-width:900px){.beneficios{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:520px){.beneficios{grid-template-columns:1fr}}
-  .beneficio{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:22px;text-align:center}
-  .beneficio .icone{width:50px;height:50px;margin:0 auto 12px;border-radius:50%;background:var(--rosa);display:grid;place-items:center;color:var(--rosa-forte)}
-  .beneficio h3{font-size:18px;margin-bottom:5px}
-  .beneficio p{font-size:13.5px;color:var(--tinta2)}
-
-  details{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:18px 22px;margin-bottom:12px}
+  details{border-bottom:1px solid var(--linha);padding:16px 2px}
   details summary{font-weight:700;cursor:pointer;font-size:15.5px;list-style:none;display:flex;justify-content:space-between;gap:12px}
   details summary::after{content:"+";color:var(--ouro);font-size:22px;line-height:1}
   details[open ] summary::after{content:"–"}
-  details p{margin-top:10px;color:var(--tinta2);font-size:14.5px}
-  .faq{max-width:800px;margin:0 auto}
+  details p{margin-top:8px;color:var(--tinta2);font-size:14.5px;max-width:68ch}
+  .faq{max-width:760px}
 
-  .cta-final{background:linear-gradient(140deg,var(--rosa),#f9efe6);border:1px solid var(--rosa2);border-radius:28px;padding:48px 26px;text-align:center}
-  .cta-final h2{font-size:clamp(30px,4.6vw,46px);margin:12px 0 12px}
+  .cta-final{text-align:center;padding:8px 0 0}
+  .cta-final h2{font-size:clamp(27px,4vw,38px);margin-bottom:10px}
   .cta-final h2 em{font-style:italic;color:var(--ouro)}
-  .cta-final p{color:#6d4a40;max-width:54ch;margin:0 auto 24px;font-size:16px}
-  .cta-acoes{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .cta-final p{color:var(--tinta2);max-width:52ch;margin:0 auto 20px;font-size:15.5px}
+  .cta-acoes{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 
-  footer{background:var(--tinta);color:#d9c8b8;padding:52px 0 110px}
-  .rodape{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
+  footer{background:var(--tinta);color:#d9c8b8;padding:44px 0;margin-top:52px}
+  .rodape{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
   @media(max-width:760px){.rodape{grid-template-columns:1fr}}
-  footer .nome{font-family:'Fraunces',serif;font-size:24px;letter-spacing:.08em;color:#fff}
-  footer .nome span{color:var(--ouro2)}
-  footer h4{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--ouro2);margin-bottom:14px}
+  footer .nome{font-family:'Fraunces',serif;font-size:22px;letter-spacing:.06em;color:#fff}
+  footer .nome span{color:var(--ouro2,#cfa14f)}
+  footer h4{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:#cfa14f;margin-bottom:12px}
   footer ul{list-style:none}
-  footer li{margin-bottom:8px;font-size:14.5px}
+  footer li{margin-bottom:7px;font-size:14px}
   footer a:hover{color:#fff}
-  .creditos{border-top:1px solid rgba(255,255,255,.14);margin-top:38px;padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
-
-  .whats-flutuante{position:fixed;right:18px;bottom:18px;z-index:40;background:var(--verde);color:#fff;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;box-shadow:0 14px 30px rgba(0,0,0,.28)}
-  .whats-flutuante:hover{background:#186a41}
+  .creditos{border-top:1px solid rgba(255,255,255,.14);margin-top:32px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
   @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
-<div class="faixa">Estoque novo toda semana · Peça as novidades no WhatsApp</div>
-
 <header>
   <div class="wrap topo">
     <a class="marca" href="#inicio" aria-label="FER Semijoias — início">
-      <img src="img-fer2/perfil-fer.jpg" alt="Foto de perfil da FER Semijoias">
-      <span><span class="nome">FER <span>SEMIJOIAS</span></span><br><small>Ourinhos · SP</small></span>
+      <img src="img-fer2/perfil-fer.jpg" alt="">
+      <span><span class="nome">FER <span>SEMIJOIAS</span></span><small>Ourinhos · SP</small></span>
     </a>
     <nav aria-label="Navegação principal">
-      <a href="#vitrine">Vitrine da semana</a>
+      <a href="#vitrine">Vitrine</a>
       <a href="#categorias">Categorias</a>
       <a href="#sobre">Sobre</a>
-      <a href="#como">Como comprar</a>
       <a class="btn verde pequeno" href="https://wa.me/5514996988736?text=Oi!%20Vim%20pelo%20site%20da%20FER%20Semijoias%20e%20quero%20ver%20as%20pe%C3%A7as%20novas%20%F0%9F%92%8E" target="_blank" rel="noopener">WhatsApp</a>
     </nav>
   </div>
@@ -208,30 +173,16 @@
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="kicker">Folheadas a ouro 18k · Hipoalergênicas</p>
         <h1>Semijoias pra usar <em>todos os dias</em></h1>
-        <p class="lead">Brincos, pulseiras, colares, anéis e alianças folheados a ouro 18k e em prata — resistentes a água e suor, sem escurecer e sem esverdear. Direto de Ourinhos/SP pra você.</p>
-        <div class="aviso-giro">
-          <span class="icone" aria-hidden="true">🔄</span>
-          <p><strong>Nosso estoque gira toda semana.</strong> A vitrine abaixo mostra as peças em destaque agora — mas chegam novidades o tempo todo. Viu algo que amou? Garanta pelo WhatsApp. Quer ver o que acabou de chegar? É só pedir.</p>
-        </div>
+        <p>Folheadas a ouro 18k e em prata, hipoalergênicas e resistentes a água e suor — sem escurecer, sem esverdear.</p>
         <div class="hero-acoes">
           <a class="btn verde" href="https://wa.me/5514996988736?text=Oi!%20Vim%20pelo%20site%20da%20FER%20Semijoias%20e%20quero%20ver%20as%20pe%C3%A7as%20novas%20%F0%9F%92%8E" target="_blank" rel="noopener">Ver as peças novas</a>
           <a class="btn linha" href="#vitrine">Vitrine da semana</a>
         </div>
-        <div class="hero-provas">
-          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Não escurece, não esverdeia</span>
-          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Pix, cartão e dinheiro</span>
-          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Mostruário na sua casa</span>
-        </div>
+        <p class="hero-nota"><strong>Estoque novo toda semana.</strong> Viu algo que amou? Garanta pelo WhatsApp.</p>
       </div>
       <div class="hero-foto">
-        <img class="principal" src="img-fer2/peca-anel-cravejado.jpg" alt="Anel cravejado folheado a ouro 18k sobre almofada de veludo bege" fetchpriority="high">
-        <img class="mini" src="img-fer2/peca-brinco-gotas.jpg" alt="Brincos gotas cravejados dourados em expositor rosa" loading="lazy">
-        <div class="cartao-preco">
-          <small>Na vitrine agora</small>
-          <strong>Anel cravejado</strong> · <span class="valor">R$ 142,90</span>
-        </div>
+        <img src="img-fer2/peca-anel-cravejado.jpg" alt="Anel cravejado folheado a ouro 18k sobre almofada de veludo bege" fetchpriority="high">
       </div>
     </div>
   </div>
@@ -239,12 +190,11 @@
   <section id="vitrine" aria-labelledby="titulo-vitrine">
     <div class="wrap">
       <div class="vitrine-cabeca">
-        <div class="cabeca" style="margin-bottom:0">
-          <p class="kicker">Vitrine da semana</p>
-          <h2 id="titulo-vitrine">Peças em <em>destaque</em></h2>
-          <p>Fotos e preços reais, direto do nosso Instagram. Como o estoque gira, uma peça pode sair a qualquer momento — se apaixonou, chama no WhatsApp.</p>
+        <div class="cabeca">
+          <h2 id="titulo-vitrine">Vitrine da <em>semana</em></h2>
+          <p>Peças em destaque agora, com foto e preço reais. Como o estoque gira, uma peça pode sair a qualquer momento.</p>
         </div>
-        <p class="atualizado">Atualizada em <b>16/12/2026</b> · 12 peças</p>
+        <p class="atualizado">Atualizada em <b>16/12/2026</b></p>
       </div>
 
       <div class="filtros" role="group" aria-label="Filtrar peças por categoria">
@@ -258,7 +208,7 @@
       <div class="pecas" id="grade-pecas">
         <article class="peca" data-cat="aneis">
           <div class="foto"><span class="tag">Destaque</span><img src="img-fer2/peca-anel-cravejado.jpg" alt="Anel cravejado folheado a ouro 18k" loading="lazy"></div>
-          <div class="corpo"><h3>Anel cravejado</h3><p class="detalhe">Folheado a ouro 18k · hipoalergênico · tam. 23/24</p>
+          <div class="corpo"><h3>Anel cravejado</h3><p class="detalhe">Ouro 18k · hipoalergênico · tam. 23/24</p>
           <p class="preco">R$ 142,90</p>
           <div class="pedir"><a href="https://wa.me/5514996988736?text=Oi!%20Vi%20na%20vitrine%20o%20anel%20cravejado%20de%20R%24%20142%2C90.%20Ainda%20tem%3F%20%F0%9F%92%8E" target="_blank" rel="noopener">Quero essa peça</a></div></div>
         </article>
@@ -270,13 +220,13 @@
         </article>
         <article class="peca" data-cat="aneis">
           <div class="foto"><span class="tag">Para casais</span><img src="img-fer2/peca-alianca-2mm.jpg" alt="Par de alianças 2mm em aço cirúrgico com banho de ouro 18k" loading="lazy"></div>
-          <div class="corpo"><h3>Par de alianças 2mm</h3><p class="detalhe">Aço cirúrgico · ouro 18k · hipoalergênicas</p>
+          <div class="corpo"><h3>Par de alianças 2mm</h3><p class="detalhe">Aço cirúrgico · ouro 18k</p>
           <p class="preco">R$ 174,00 <small>o par · R$ 87 cada</small></p>
           <div class="pedir"><a href="https://wa.me/5514996988736?text=Oi!%20Vi%20na%20vitrine%20o%20par%20de%20alian%C3%A7as%202mm%20de%20R%24%20174%2C00.%20Ainda%20tem%3F%20%F0%9F%92%8E" target="_blank" rel="noopener">Quero essa peça</a></div></div>
         </article>
         <article class="peca" data-cat="colares">
           <div class="foto"><img src="img-fer2/peca-gargantilha-dupla.jpg" alt="Gargantilha dupla em aço cirúrgico com banho de ouro 18k" loading="lazy"></div>
-          <div class="corpo"><h3>Gargantilha dupla</h3><p class="detalhe">Aço cirúrgico · não escurece · resistente a água e suor</p>
+          <div class="corpo"><h3>Gargantilha dupla</h3><p class="detalhe">Aço cirúrgico · não escurece</p>
           <p class="preco">R$ 167,00</p>
           <div class="pedir"><a href="https://wa.me/5514996988736?text=Oi!%20Vi%20na%20vitrine%20a%20gargantilha%20dupla%20de%20R%24%20167%2C00.%20Ainda%20tem%3F%20%F0%9F%92%8E" target="_blank" rel="noopener">Quero essa peça</a></div></div>
         </article>
@@ -288,13 +238,13 @@
         </article>
         <article class="peca" data-cat="aneis">
           <div class="foto"><img src="img-fer2/peca-alianca-4mm.jpg" alt="Par de alianças 4mm em aço cirúrgico com banho de ouro 18k" loading="lazy"></div>
-          <div class="corpo"><h3>Par de alianças 4mm</h3><p class="detalhe">Aço cirúrgico · ouro 18k · hipoalergênicas</p>
+          <div class="corpo"><h3>Par de alianças 4mm</h3><p class="detalhe">Aço cirúrgico · ouro 18k</p>
           <p class="preco">R$ 202,00 <small>o par · R$ 101 cada</small></p>
           <div class="pedir"><a href="https://wa.me/5514996988736?text=Oi!%20Vi%20na%20vitrine%20o%20par%20de%20alian%C3%A7as%204mm%20de%20R%24%20202%2C00.%20Ainda%20tem%3F%20%F0%9F%92%8E" target="_blank" rel="noopener">Quero essa peça</a></div></div>
         </article>
         <article class="peca" data-cat="brincos">
           <div class="foto"><img src="img-fer2/peca-brinco-ferradura.jpg" alt="Brincos ferradura coração zircônia folheados a ouro 18k" loading="lazy"></div>
-          <div class="corpo"><h3>Brincos ferradura coração</h3><p class="detalhe">Zircônia · folheados a ouro 18k</p>
+          <div class="corpo"><h3>Brincos ferradura coração</h3><p class="detalhe">Zircônia · ouro 18k</p>
           <p class="preco">R$ 99,00</p>
           <div class="pedir"><a href="https://wa.me/5514996988736?text=Oi!%20Vi%20na%20vitrine%20os%20brincos%20ferradura%20cora%C3%A7%C3%A3o%20de%20R%24%2099%2C00.%20Ainda%20tem%3F%20%F0%9F%92%8E" target="_blank" rel="noopener">Quero essa peça</a></div></div>
         </article>
@@ -318,21 +268,20 @@
         </article>
         <article class="peca" data-cat="brincos">
           <div class="foto"><img src="img-fer2/peca-brinco-bolinha-m.jpg" alt="Brinco bolinha tamanho M folheado a ouro 18k" loading="lazy"></div>
-          <div class="corpo"><h3>Brinco bolinha M</h3><p class="detalhe">Folheado a ouro 18k · o clássico de todo dia</p>
+          <div class="corpo"><h3>Brinco bolinha M</h3><p class="detalhe">Ouro 18k · o clássico de todo dia</p>
           <p class="preco">R$ 18,00</p>
           <div class="pedir"><a href="https://wa.me/5514996988736?text=Oi!%20Vi%20na%20vitrine%20o%20brinco%20bolinha%20M%20de%20R%24%2018%2C00.%20Ainda%20tem%3F%20%F0%9F%92%8E" target="_blank" rel="noopener">Quero essa peça</a></div></div>
         </article>
         <article class="peca" data-cat="brincos">
           <div class="foto"><img src="img-fer2/peca-brinco-bolinha-p.jpg" alt="Brinco bolinha tamanho pequeno folheado a ouro 18k" loading="lazy"></div>
-          <div class="corpo"><h3>Brinco bolinha P</h3><p class="detalhe">Folheado a ouro 18k · delicado</p>
+          <div class="corpo"><h3>Brinco bolinha P</h3><p class="detalhe">Ouro 18k · delicado</p>
           <p class="preco">R$ 11,00</p>
           <div class="pedir"><a href="https://wa.me/5514996988736?text=Oi!%20Vi%20na%20vitrine%20o%20brinco%20bolinha%20P%20de%20R%24%2011%2C00.%20Ainda%20tem%3F%20%F0%9F%92%8E" target="_blank" rel="noopener">Quero essa peça</a></div></div>
         </article>
       </div>
 
       <div class="vitrine-fim">
-        <h3>Não achou o que procurava?</h3>
-        <p>Essas são só as peças em destaque desta semana. O estoque completo muda o tempo todo — chama no WhatsApp que a Fer te mostra as peças que acabaram de chegar, no seu estilo e no seu bolso.</p>
+        <p><strong>Não achou o que procurava?</strong> Essas são só as peças em destaque desta semana. Chama no WhatsApp que a Fer te mostra o que acabou de chegar.</p>
         <a class="btn verde" href="https://wa.me/5514996988736?text=Oi!%20Quero%20ver%20as%20pe%C3%A7as%20novas%20da%20FER%20Semijoias%20%F0%9F%92%8E" target="_blank" rel="noopener">Pedir as peças novas</a>
       </div>
     </div>
@@ -341,33 +290,32 @@
   <section id="categorias" aria-labelledby="titulo-categorias" style="padding-top:0">
     <div class="wrap">
       <div class="cabeca">
-        <p class="kicker">Categorias</p>
         <h2 id="titulo-categorias">Procurando algo <em>específico?</em></h2>
-        <p>Toque numa categoria e a conversa já abre no WhatsApp pedindo as opções disponíveis hoje.</p>
+        <p>Toque numa categoria e a conversa já abre pedindo as opções de hoje.</p>
       </div>
       <div class="categorias">
         <a class="categoria" href="https://wa.me/5514996988736?text=Oi!%20Quero%20ver%20os%20brincos%20dispon%C3%ADveis%20%F0%9F%92%8E" target="_blank" rel="noopener">
-          <img src="img-fer2/peca-brinco-gotas.jpg" alt="Brincos gotas cravejados" loading="lazy">
-          <span><h3>Brincos</h3><p>Bolinha, cravejados, zircônia, pérola</p><span class="desde">a partir de R$ 11</span></span>
+          <img src="img-fer2/peca-brinco-gotas.jpg" alt="" loading="lazy">
+          <span><h3>Brincos</h3><p>Bolinha, cravejados, zircônia</p><span class="desde">a partir de R$ 11</span></span>
         </a>
         <a class="categoria" href="https://wa.me/5514996988736?text=Oi!%20Quero%20ver%20an%C3%A9is%20e%20alian%C3%A7as%20dispon%C3%ADveis%20%F0%9F%92%8E" target="_blank" rel="noopener">
-          <img src="img-fer2/peca-alianca-2mm.jpg" alt="Alianças douradas" loading="lazy">
+          <img src="img-fer2/peca-alianca-2mm.jpg" alt="" loading="lazy">
           <span><h3>Anéis e alianças</h3><p>Cravejados e pares em aço cirúrgico</p><span class="desde">par a partir de R$ 174</span></span>
         </a>
         <a class="categoria" href="https://wa.me/5514996988736?text=Oi!%20Quero%20ver%20colares%20e%20gargantilhas%20dispon%C3%ADveis%20%F0%9F%92%8E" target="_blank" rel="noopener">
-          <img src="img-fer2/peca-gargantilha-luz.jpg" alt="Gargantilha ponto de luz" loading="lazy">
-          <span><h3>Colares e gargantilhas</h3><p>Ponto de luz, gota, escapulário</p><span class="desde">a partir de R$ 60</span></span>
+          <img src="img-fer2/peca-gargantilha-luz.jpg" alt="" loading="lazy">
+          <span><h3>Colares</h3><p>Ponto de luz, gota, escapulário</p><span class="desde">a partir de R$ 60</span></span>
         </a>
         <a class="categoria" href="https://wa.me/5514996988736?text=Oi!%20Quero%20ver%20as%20pulseiras%20dispon%C3%ADveis%20%F0%9F%92%8E" target="_blank" rel="noopener">
-          <img src="img-fer2/peca-conjunto-infantil.jpg" alt="Conjunto infantil dourado" loading="lazy">
+          <img src="img-fer2/peca-conjunto-infantil.jpg" alt="" loading="lazy">
           <span><h3>Pulseiras e infantil</h3><p>Femininas, masculinas e infantis</p><span class="desde">a partir de R$ 24</span></span>
         </a>
         <a class="categoria" href="https://wa.me/5514996988736?text=Oi!%20Quero%20ver%20as%20tornozeleiras%20dispon%C3%ADveis%20%F0%9F%92%8E" target="_blank" rel="noopener">
-          <img src="img-fer2/peca-brinco-ferradura.jpg" alt="Peça dourada com zircônia" loading="lazy">
+          <img src="img-fer2/peca-brinco-ferradura.jpg" alt="" loading="lazy">
           <span><h3>Tornozeleiras</h3><p>Delicadas e resistentes</p><span class="desde">a partir de R$ 72</span></span>
         </a>
         <a class="categoria" href="https://wa.me/5514996988736?text=Oi!%20Quero%20um%20presente%20da%20FER%20Semijoias%20%F0%9F%8E%81" target="_blank" rel="noopener">
-          <img src="img-fer2/peca-anel-cravejado.jpg" alt="Anel cravejado dourado" loading="lazy">
+          <img src="img-fer2/peca-anel-cravejado.jpg" alt="" loading="lazy">
           <span><h3>Para presentear</h3><p>Conjuntos e peças que marcam</p><span class="desde">a partir de R$ 90</span></span>
         </a>
       </div>
@@ -376,20 +324,14 @@
 
   <section id="sobre" aria-labelledby="titulo-sobre" style="padding-top:0">
     <div class="wrap sobre">
-      <div class="fotos">
-        <img src="img-fer2/peca-brinco-cravejado.jpg" alt="Brinco cravejado dourado em close" loading="lazy">
-        <img src="img-fer2/peca-brinco-infinito.jpg" alt="Brinco infinito cravejado dourado" loading="lazy">
-        <img src="img-fer2/peca-gargantilha-dupla.jpg" alt="Gargantilha dupla dourada" loading="lazy">
-      </div>
+      <div class="foto"><img src="img-fer2/peca-brinco-cravejado.jpg" alt="Brinco cravejado dourado em close" loading="lazy"></div>
       <div>
-        <p class="kicker">Sobre a FER</p>
         <h2 id="titulo-sobre">Uma loja feita de <em>perto</em></h2>
         <p>A FER Semijoias nasceu em Ourinhos/SP com uma ideia simples: semijoia bonita, com banho de ouro 18k de verdade, pra usar todos os dias sem medo de escurecer.</p>
-        <p>Aqui você não fala com robô nem com call center. Você fala com a Fer — que escolhe cada peça, leva o mostruário até a sua casa e te ajuda a encontrar o brilho certo pro seu estilo e pro seu momento.</p>
-        <p>Como o estoque é renovado toda semana, cada visita à vitrine é uma descoberta: a peça perfeita pode ter acabado de chegar.</p>
+        <p>Aqui você fala direto com a Fer — que escolhe cada peça, leva o mostruário até a sua casa e te ajuda a encontrar o brilho certo pro seu estilo. Como o estoque é renovado toda semana, cada visita à vitrine é uma descoberta.</p>
         <div class="assinatura">
           <img src="img-fer2/perfil-fer.jpg" alt="Foto de perfil da FER Semijoias">
-          <span><strong>Fer</strong><span>FER Semijoias · @semijoias.fer · Ourinhos/SP</span></span>
+          <span><strong>Fer</strong><span>@semijoias.fer · Ourinhos/SP</span></span>
         </div>
       </div>
     </div>
@@ -397,73 +339,46 @@
 
   <section class="como" id="como" aria-labelledby="titulo-como">
     <div class="wrap">
-      <div class="cabeca centro">
-        <p class="kicker">Como comprar</p>
-        <h2 id="titulo-como">Simples, <em>do seu jeito</em></h2>
+      <div class="cabeca">
+        <h2 id="titulo-como">Como <em>comprar</em></h2>
+        <p>Sem carrinho e sem cadastro: você conversa, escolhe e recebe.</p>
       </div>
       <div class="passos">
-        <article class="passo"><div class="num">1</div><h3>Chame no WhatsApp</h3><p>Toque em qualquer botão desta página. Se for uma peça da vitrine, a mensagem já vai escrita — é só enviar.</p></article>
-        <article class="passo"><div class="num">2</div><h3>Veja as novidades</h3><p>A Fer te mostra as peças disponíveis hoje, incluindo as que acabaram de chegar e ainda nem entraram na vitrine.</p></article>
-        <article class="passo"><div class="num">3</div><h3>Experimente e pague</h3><p>Levamos o mostruário até você em Ourinhos/SP. Pague no Pix, cartão de crédito ou débito, ou em dinheiro.</p></article>
+        <article class="passo"><div class="num">1</div><h3>Chame no WhatsApp</h3><p>Toque em qualquer botão da página. Se for uma peça da vitrine, a mensagem já vai escrita.</p></article>
+        <article class="passo"><div class="num">2</div><h3>Veja as novidades</h3><p>A Fer te mostra o que está disponível hoje, incluindo o que ainda nem entrou na vitrine.</p></article>
+        <article class="passo"><div class="num">3</div><h3>Experimente e pague</h3><p>Levamos o mostruário até você em Ourinhos/SP. Pix, cartão ou dinheiro.</p></article>
       </div>
-      <div class="pagamentos" aria-label="Formas de pagamento aceitas"><span>Pix</span><span>Cartão de crédito</span><span>Cartão de débito</span><span>Dinheiro</span></div>
-    </div>
-  </section>
-
-  <section aria-labelledby="titulo-beneficios">
-    <div class="wrap">
-      <div class="cabeca centro">
-        <p class="kicker">Por que a FER</p>
-        <h2 id="titulo-beneficios">Feita pra <em>vida real</em></h2>
-      </div>
-      <div class="beneficios">
-        <article class="beneficio">
-          <div class="icone"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6l7-3z"/></svg></div>
-          <h3>Hipoalergênicas</h3><p>Aço cirúrgico e folheadas pensadas pra peles sensíveis.</p>
-        </article>
-        <article class="beneficio">
-          <div class="icone"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 3c3 4.5 6 8 6 11a6 6 0 1 1-12 0c0-3 3-6.5 6-11z"/></svg></div>
-          <h3>Água e suor</h3><p>Não escurece, não esverdeia — banho e academia liberados.</p>
-        </article>
-        <article class="beneficio">
-          <div class="icone"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1v-9z"/></svg></div>
-          <h3>Mostruário em casa</h3><p>Levamos até você em Ourinhos/SP, pra provar sem pressa.</p>
-        </article>
-        <article class="beneficio">
-          <div class="icone"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/></svg></div>
-          <h3>Novidades toda semana</h3><p>Estoque renovado sempre — peça as peças novas no WhatsApp.</p>
-        </article>
+      <div class="selos">
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Hipoalergênicas</span>
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Não escurece, não esverdeia</span>
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Resistente a água e suor</span>
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Pix, cartão e dinheiro</span>
       </div>
     </div>
   </section>
 
-  <section aria-labelledby="titulo-duvidas" style="padding-top:0">
+  <section aria-labelledby="titulo-duvidas">
     <div class="wrap">
-      <div class="cabeca centro">
-        <p class="kicker">Dúvidas frequentes</p>
-        <h2 id="titulo-duvidas">Antes de <em>pedir</em></h2>
+      <div class="cabeca">
+        <h2 id="titulo-duvidas">Dúvidas <em>frequentes</em></h2>
       </div>
       <div class="faq">
-        <details><summary>Por que não dá pra comprar direto pelo site?</summary><p>Porque nosso estoque gira toda semana: peças novas chegam e outras saem rápido. Pra você nunca pagar por uma peça que já acabou, a compra é feita conversando no WhatsApp — assim a Fer confirma a disponibilidade na hora e ainda te mostra as novidades que nem entraram na vitrine.</p></details>
-        <details><summary>A peça que eu vi na vitrine ainda está disponível?</summary><p>Provavelmente sim, mas como o estoque gira, o melhor é confirmar: toque em “Quero essa peça” e a mensagem já pergunta por ela. Se tiver acabado, a Fer te mostra opções parecidas que acabaram de chegar.</p></details>
-        <details><summary>As peças escurecem ou esverdeiam?</summary><p>Não. Nossas peças folheadas a ouro 18k e em aço cirúrgico são resistentes a água e suor — feitas pra usar todos os dias sem escurecer nem esverdear.</p></details>
-        <details><summary>Tenho alergia a bijuteria. Posso usar?</summary><p>Pode sim: trabalhamos com peças hipoalergênicas, pensadas justamente pra quem tem pele sensível. Se tiver dúvida sobre uma peça específica, chame no WhatsApp que a gente te orienta.</p></details>
-        <details><summary>Como funciona o mostruário em casa?</summary><p>Você chama no WhatsApp, combinamos o melhor horário e levamos o mostruário até você em Ourinhos/SP. Você experimenta as peças com calma e só leva o que amar.</p></details>
-        <details><summary>Quais formas de pagamento vocês aceitam?</summary><p>Pix, cartão de crédito, cartão de débito e dinheiro.</p></details>
+        <details><summary>Por que não dá pra comprar direto pelo site?</summary><p>Porque nosso estoque gira toda semana: peças novas chegam e outras saem rápido. Comprando pelo WhatsApp, a Fer confirma a disponibilidade na hora e ainda te mostra as novidades que nem entraram na vitrine.</p></details>
+        <details><summary>A peça que eu vi na vitrine ainda está disponível?</summary><p>Provavelmente sim, mas vale confirmar: toque em “Quero essa peça” e a mensagem já pergunta por ela. Se tiver acabado, a Fer te mostra opções parecidas que acabaram de chegar.</p></details>
+        <details><summary>As peças escurecem ou esverdeiam?</summary><p>Não. São folheadas a ouro 18k e em aço cirúrgico, resistentes a água e suor — feitas pra usar todos os dias.</p></details>
+        <details><summary>Tenho alergia a bijuteria. Posso usar?</summary><p>Pode sim: as peças são hipoalergênicas, pensadas pra peles sensíveis. Na dúvida sobre uma peça, chame no WhatsApp.</p></details>
+        <details><summary>Como funciona o mostruário em casa?</summary><p>Você chama no WhatsApp, combinamos o horário e levamos o mostruário até você em Ourinhos/SP. Você experimenta com calma e só leva o que amar.</p></details>
       </div>
     </div>
   </section>
 
   <section style="padding-top:0" aria-labelledby="titulo-cta">
-    <div class="wrap">
-      <div class="cta-final">
-        <p class="kicker">FER Semijoias</p>
-        <h2 id="titulo-cta">Quer ver o que <em>acabou de chegar?</em></h2>
-        <p>Chama no WhatsApp e pede as peças novas. A Fer te responde com as fotos do estoque de hoje — sem compromisso.</p>
-        <div class="cta-acoes">
-          <a class="btn verde" href="https://wa.me/5514996988736?text=Oi!%20Quero%20ver%20as%20pe%C3%A7as%20novas%20da%20FER%20Semijoias%20%F0%9F%92%8E" target="_blank" rel="noopener">Pedir as peças novas</a>
-          <a class="btn linha" href="https://www.instagram.com/semijoias.fer/" target="_blank" rel="noopener">Ver no Instagram</a>
-        </div>
+    <div class="wrap cta-final">
+      <h2 id="titulo-cta">Quer ver o que <em>acabou de chegar?</em></h2>
+      <p>Chama no WhatsApp e pede as peças novas. A Fer te responde com as fotos do estoque de hoje, sem compromisso.</p>
+      <div class="cta-acoes">
+        <a class="btn verde" href="https://wa.me/5514996988736?text=Oi!%20Quero%20ver%20as%20pe%C3%A7as%20novas%20da%20FER%20Semijoias%20%F0%9F%92%8E" target="_blank" rel="noopener">Pedir as peças novas</a>
+        <a class="btn linha" href="https://www.instagram.com/semijoias.fer/" target="_blank" rel="noopener">Ver no Instagram</a>
       </div>
     </div>
   </section>
@@ -474,7 +389,7 @@
     <div class="rodape">
       <div>
         <p class="nome">FER <span>SEMIJOIAS</span></p>
-        <p style="margin-top:12px">Semijoias folheadas a ouro 18k e prata, para usar todos os dias. Ourinhos/SP — levamos o mostruário até você.</p>
+        <p style="margin-top:10px">Folheadas a ouro 18k e prata, para usar todos os dias. Ourinhos/SP.</p>
       </div>
       <div>
         <h4>Navegue</h4>
@@ -500,10 +415,6 @@
     </div>
   </div>
 </footer>
-
-<a class="whats-flutuante" href="https://wa.me/5514996988736?text=Oi!%20Vim%20pelo%20site%20da%20FER%20Semijoias%20e%20quero%20ver%20as%20pe%C3%A7as%20novas%20%F0%9F%92%8E" target="_blank" rel="noopener" aria-label="Falar com a FER Semijoias no WhatsApp">
-  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.11 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35zM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 1 1 8.38 4.63zm0-21.79C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9C23.94 5.34 18.6 0 12.04 0z"/></svg>
-</a>
 
 <script>
   document.querySelectorAll('.filtro').forEach(function(botao){
